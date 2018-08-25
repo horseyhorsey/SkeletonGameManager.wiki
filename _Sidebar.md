@@ -11,11 +11,18 @@
   * [LEDs][machineleds]
   * [Coils][machinecoils]
 * [Assets][assets]
-* [Attract][attract]
+  * [Lamp / RGB Shows][assetlampshows]
+  * [Fonts][assetfonts]
+  * [Progress (Loading)][assetloading]
+  * [Animations][assetanims]
+  * [Audio][assetaudio]
+* [Sequences / Scenes][sequences]
+  * [Attract][sequenceattract]
+  * [Sequences][sequenceattract]
 * [Score Display][scoredisplay]
 * [Recordings][recordings]
-* [Scene Grab][scenegrab]
 * [Trophy's][trophy]
+* [Scene Grab][scenegrab]
 
 ## Game Menu
 * [Game Menu][gamemenu]
@@ -39,7 +46,18 @@
 [machinecoils]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Coils
 
 [assets]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets
-[attract]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Attract
+[assetlampshows]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets-Lampshow
+[assetfonts]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets-Fonts
+[assetloading]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets-Progress
+[assetanims]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets-Animations
+[assetaudio]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets-Audio
+
+
+[sequences]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Sequences-Scenes
+[sequenceattract]:https://github.com/horseyhorsey/SkeletonGameManager/wiki/Attract 
+[sequencescenes]:https://github.com/horseyhorsey/SkeletonGameManager/wiki/Sequences
+
+
 [gamemenu]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Game-Menu
 [existinggame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Existing
 [newgame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/New-Game

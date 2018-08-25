@@ -1,3 +1,12 @@
+### SkeletonGame.com
+
+[SkeletonGame.com config.yaml Guide][sgconfig]
+[sgconfig]: http://skeletongame.com/step-2-config-and-machine-yaml-files/
+
+
+----------
+
+
 ![text](img/config_yaml.jpg)
 
 ##Saving config.yaml
