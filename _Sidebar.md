@@ -31,7 +31,7 @@
 [assets]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets
 [attract]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Attract
 [gamemenu]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Game-Menu
-[existinggame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Existing-Game
+[existinggame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Existing
 [newgame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/New-Game
 [exports]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Export
 [logs]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Logs
