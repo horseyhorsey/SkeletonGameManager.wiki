@@ -6,6 +6,10 @@
 ## Views
 * [Game Config][gameconfig]
 * [Machine Config][machineconfig]
+  * [Switches][machineswitches]
+  * [Lamps][machinelamps]
+  * [LEDs][machineleds]
+  * [Coils][machinecoils]
 * [Assets][assets]
 * [Attract][attract]
 * [Score Display][scoredisplay]
@@ -27,7 +31,13 @@
 
 [home]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Home
 [gameconfig]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Game-Config
+
 [machineconfig]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Config
+[machineswitches]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Switches
+[machinelamps]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Lamps
+[machineleds]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-LEDs
+[machinecoils]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Coils
+
 [assets]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Assets
 [attract]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Attract
 [gamemenu]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Game-Menu
