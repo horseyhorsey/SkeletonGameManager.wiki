@@ -14,7 +14,13 @@ The machine.yaml configures every part needed of Pinball machine.
 
 ### Machine Config Tabs 
 
-[Switches](https://github.com/horseyhorsey/), [Lamps](https://github.com/horseyhorsey/), [Leds](https://github.com/horseyhorsey/), [Coils](https://github.com/horseyhorsey/)
+[Switches](https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Switches), [Lamps](https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Lamps), [Leds](https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-LEDs), [Coils](https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Coils)
+
+[machineconfig]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Config
+[machineswitches]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Switches
+[machinelamps]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Lamps
+[machineleds]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-LEDs
+[machinecoils]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Machine-Coils
 
 
 
