@@ -3,7 +3,6 @@
 * [Existing][existinggame]
 * [New Game][newgame]
 
-
 ## Views
 * [Game Config][gameconfig]
 * [Machine Config][machineconfig]
