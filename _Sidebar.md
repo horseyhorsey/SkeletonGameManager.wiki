@@ -18,7 +18,7 @@
   * [Audio][assetaudio]
 * [Sequences / Scenes][sequences]
   * [Attract][sequenceattract]
-  * [Sequences][sequenceattract]
+  * [Sequences][sequencescenes]
 * [Score Display][scoredisplay]
 * [Recordings][recordings]
 * [Trophy's][trophy]
