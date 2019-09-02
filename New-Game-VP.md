@@ -65,4 +65,5 @@ SGM:
 * Name `S15` to `outlaneR`
 * Make these switches have a ball search reset 
 * Save
+* Export > Pyprocgame > Switch Methods
 * Export > Visual Pinball > Switch Methods
