@@ -61,6 +61,7 @@
 [gamemenu]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Game-Menu
 [existinggame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Existing
 [newgame]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/New-Game
+[newgamevp]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/New-Game-VisualPinball
 [exports]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Export
 [logs]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Logs
 [scoredisplay]: https://github.com/horseyhorsey/SkeletonGameManager/wiki/Score-Display
