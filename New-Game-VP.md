@@ -6,11 +6,12 @@
 
 ----
 
-SGM: Create new EmptyGameVP name it VpTest
+SGM: Create new EmptyGameVP name it VpTest.
 
-Load the game
-
-Export > Full Table Script
+* Load the game
+* View > Machine
+* Rename S85 > S87 to "NOT USED"
+* Export > Full Table Script
 
 ----
 
@@ -27,21 +28,7 @@ Open VP_ScriptFull.txt and copy the contents
 VP: paste in script
 
 Script Adjustments:
-
-	Replace the trough script:
-	
-		'Create trough and any ballstacks etc
-		Set bsTrough = New cvpmBallStack
-		bsTrough.InitSw 0, 84, 83, 82, 81, 0, 0, 0
-		bsTrough.InitKick BallRelease, 90, 8
-		bsTrough.Balls = 4
-		bsTrough.CreateEvents "bsTrough",  Drain
-		bsTrough.InitEntrySnd "Drain", "Solenoid"
-		bsTrough.InitExitSnd "popper_ball", "Solenoid"
-		
-	Replace the callback:	
-		SolCallback(13) = "bsTrough.SolOut"			
-		
+			
 	Replace this section:
 		Const UseLamps = True ' This enables the Core.vbs to update 
 		'Set LampCallback = GetRef("UpdateMultipleLamps") ' This empty callback uses Core.vbs do the lamp updatesSub UpdateMultipleLamps : End Sub ' Use this to do other things when lamps changed
