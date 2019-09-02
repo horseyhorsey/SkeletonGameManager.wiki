@@ -61,9 +61,7 @@ Run the game in VP
 SGM:
 
 * View > Machine
-* Name `S14` to `outlaneL`
-* Name `S15` to `outlaneR`
-* Make these switches have a ball search reset 
-* Save
+* S21 S22 are our Outlanes. Make these switches have a ball search reset and tagged with early_save
 * Export > Pyprocgame > Switch Methods
 * Export > Visual Pinball > Switch Methods
+
