@@ -53,3 +53,14 @@ Script Adjustments:
       yaml: /../games/VpTest/config/machine.yaml
 
 Run the game in VP  
+
+---
+
+## Wiring up the Outlanes
+
+SGM:
+
+* View > Machine
+* Name `S14` to `outlaneL`
+* Name `S15` to `outlaneR`
+* Make these switches have a ball search reset 
