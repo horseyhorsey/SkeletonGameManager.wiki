@@ -11,7 +11,7 @@ SGM: Create new EmptyGameVP name it VpTest.
 * Load the game
 * View > Machine
 * Rename S85 > S87 to "NOT USED"
-* Export > Full Table Script
+* Save and Menu > Export > Full Table Script
 
 ----
 
