@@ -64,3 +64,5 @@ SGM:
 * Name `S14` to `outlaneL`
 * Name `S15` to `outlaneR`
 * Make these switches have a ball search reset 
+* Save
+* Export > Visual Pinball > Switch Methods
