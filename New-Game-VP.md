@@ -63,6 +63,6 @@ Script Adjustments:
     VpTest:
       path: /../games/VpTest
       kls: Game.Game
-      yaml: /../games/VpTest/config/machine.yaml` 
+      yaml: /../games/VpTest/config/machine.yaml
 
 Run the game in VP  
