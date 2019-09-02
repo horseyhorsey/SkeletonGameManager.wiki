@@ -2,6 +2,7 @@
 * [Home][home]
 * [Existing][existinggame]
 * [New Game][newgame]
+* [New Game Vp][newgamevp]
 
 ## Views
 * [Game Config][gameconfig]
