@@ -113,6 +113,17 @@ PROC:
         super(BaseGameMode, self).__init__(game=game, priority=5, mode_type=AdvancedMode.Game)
         self.starting_ball = False
 
+* Set the `starting_ball` to `True` in the `evt_ball_starting` handler
+
+        def evt_ball_starting(self):
+            """ an event that gets fired when a ball is starting (for any player) """
+
+            # since we might actually want to account for time spent in the trough,
+            # let's reset the timer when the shooter lane goes inactive.
+            self.game.sound.fadeout_music()
+            self.game.sound.play_music('base-music-bgm')
+            self.starting_ball = True   
+
 * Create a switch handler for the `shooter` when inactive to start the ball save
 
         def sw_shooterLane_inactive_for_250ms(self, sw):
