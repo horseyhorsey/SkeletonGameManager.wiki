@@ -73,7 +73,7 @@ SGM:
 * Export > Pyprocgame > Switch Methods
 * Export > Visual Pinball > Switch Methods
 
-GameMode:
+PROC:
 
 * Open pyprocgame_switch_hits.py that was exported to the game folder.
 * Copy the methods into the `my_modes/BaseGameMode.py` file.
