@@ -60,7 +60,9 @@ Run the game in VP
 ## Wiring up the Outlanes
 
 > Editing python files you need to be aware of indentation.
+
 > To save time after you make python mode file changes would be to run the game from SGM. Game > Run
+
 > Logs to the `game/logs` directory
 
 SGM:
