@@ -9,6 +9,7 @@
 SGM: Create new EmptyGameVP name it VpTest.
 
 * Load the game
+* GameConfig > Display > Set scale 3x
 * View > Machine
 * Rename S85 > S87 to "NOT USED"
 * Save and Menu > Export > Full Table Script
@@ -124,7 +125,7 @@ PROC:
             self.game.sound.play_music('base-music-bgm')
             self.starting_ball = True   
 
-* Create a switch handler for the `shooter` when inactive to start the ball save
+* Create a switch handler for the `shooter` when inactive to start the ball save.
 
         def sw_shooterLane_inactive_for_250ms(self, sw):
             if self.starting_ball:
