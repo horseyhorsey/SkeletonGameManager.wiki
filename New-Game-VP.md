@@ -65,3 +65,20 @@ SGM:
 * Export > Pyprocgame > Switch Methods
 * Export > Visual Pinball > Switch Methods
 
+GameMode:
+
+* Open pyprocgame_switch_hits.py that was exported to the game folder.
+* Copy the methods into the `my_modes/BaseGameMode.py` file.
+
+
+        def sw_outlaneL_active(self, sw):         
+            return procgame.game.SwitchContinue
+        def sw_outlaneR_active(self, sw):
+            return procgame.game.SwitchContinue
+
+* Add a score to each method
+
+        def sw_outlaneR_active(self, sw):
+            self.game.score(1000)
+            return procgame.game.SwitchContinue
+
