@@ -100,7 +100,7 @@ Run game and hit the outlanes to score 1000
 
 ---
 
-### Add ball save lamp
+### Add ball save + Lamp
 
 SGM:
 * View > Machine > Lamps
