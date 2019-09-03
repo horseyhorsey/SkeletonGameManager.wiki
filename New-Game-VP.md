@@ -202,4 +202,38 @@ VP:
         ' spinner hit 
         Sub sw24_Spin():vpmTimer.PulseSw 24:End Sub
 
+----
+
+### Add Saucer
+
+SGM:
+* View > Machine > Switches
+* Name switch `S25` as `saucer1`
+* Set the dropdown type to `Saucer`
+* View > Machine > Coils
+* Name coil `C01` as `saucer1`
+* Check to do a ball search from this kicker
+* Save
+* Export > Visual Pinball > Full script
+
+PROC:
+* Create a switch handler for `spinner1` when active
+
+        def sw_spinner1_active(self, sw):
+            self.game.score(50)           
+            self.game.sound.play('service_next')
+            return procgame.game.SwitchContinue
+
+VP:
+* Create a new kicker object.
+* Set the display to `KickerCup`
+* Name it `sw25`
+* Copy ball stack routine from the `VP_ScriptFull.txt` and paste into the table script under the `bsTrough`
+
+        Set bssaucer1=New cvpmSaucer : With bssaucer1
+        .initKicker sw25, 25, 80, 5
+        .initSounds "Solenoid", "Solenoid", "Solenoid"
+        .CreateEvents "bssaucer1", sw25
+        End With
+
 
