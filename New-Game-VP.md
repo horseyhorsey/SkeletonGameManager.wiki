@@ -232,7 +232,9 @@ VP:
 * Create a new kicker object.
 * Set the display to `KickerCup`
 * Name it `sw25`
-* Add `bstrough` to global variables. `Dim bsTrough, bssaucer1`
+* Add `bssaucer1` to global variables. 
+
+        `Dim bsTrough, bssaucer1`
 * Copy ball stack routine from the `VP_ScriptFull.txt` and paste into the table script under the `bsTrough`
 
         Set bssaucer1=New cvpmSaucer : With bssaucer1
