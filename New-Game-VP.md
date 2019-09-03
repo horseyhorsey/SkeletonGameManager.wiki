@@ -85,7 +85,7 @@ GameMode:
 VP:
 
 * Create 2 switches by the table outlanes. Name them `sw21` and `sw22`
-* Open the exported VP_Switch.txt and copy the outlane subs.
+* Open the exported VP_Switch.txt and copy the outlane subs. (you will already have these subs if followed above)
 
         ' outlaneL hit 
         Sub sw21_Hit():Controller.Switch(21) = 1 :End Sub
