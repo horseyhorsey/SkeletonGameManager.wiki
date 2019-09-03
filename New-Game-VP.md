@@ -106,6 +106,21 @@ SGM:
 * View > Machine > Lamps
 * Check you have a lamp with a tag named `shoot_again`. `L12`
 
+PROC:
+
+* Add a `starting_ball` variable to the `BaseGameMode.py` under the super method.
+
+        super(BaseGameMode, self).__init__(game=game, priority=5, mode_type=AdvancedMode.Game)
+        self.starting_ball = False
+
+* Create a switch handler for the `shooter` when inactive to start the ball save
+
+        def sw_shooterLane_inactive_for_250ms(self, sw):
+            if self.starting_ball:
+                self.starting_ball = False
+                self.game.enable_ball_saver(num_balls_to_save=1, allow_multiple_saves=True)            
+            return procgame.game.SwitchContinue
+
 VP:
 * Add a new light and place near flippers
 * Rename to L12
