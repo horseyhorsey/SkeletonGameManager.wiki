@@ -1,7 +1,9 @@
 
 ----------
 
-Uses Ffmpeg = Path to executable is set in the UI's .config file.
+Uses Ffmpeg = Path to ffmpeg root is set in the UI's .config file. `C:\ffmpeg\`
+
+App looks under the plaftform. `C:\ffmpeg\x86\ffmpeg.exe`
 
 #### This view is to speed up process of using / getting Video ready to use with SkeletonGame.
 
