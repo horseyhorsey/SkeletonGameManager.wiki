@@ -175,5 +175,31 @@ VP:
         ' target1 hit 
         Sub sw23_Hit():vpmTimer.PulseSw 23:End Sub
 
+----
+
+### Add Spinner
+
+SGM:
+* View > Machine > Switches
+* Name S24 as `spinner1`
+* Set the dropdown type to `Spinner`
+* Save
+* Export > Visual Pinball > Switches
+
+PROC:
+* Create a switch handler for `target1` when active
+
+        def sw_spinner1_active(self, sw):
+            self.game.score(50)           
+            self.game.sound.play('service_next')
+            return procgame.game.SwitchContinue
+
+VP:
+* Create a new spinner object. (place where you can hit)
+* Name it `sw24`
+* Copy the subroutine from the VP switch export. `VP_switch.txt` and paste into the table script.
+
+        ' spinner hit 
+        Sub sw24_Spin():vpmTimer.PulseSw 24:End Sub
 
 
