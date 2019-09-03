@@ -147,3 +147,33 @@ VP:
 * Add 12 to the lights timer interval box
 * Add to collection `AllLamps`. Right click lamp and `add to collection`.
 * Save and Run
+
+----
+
+### Add Target
+
+SGM:
+* View > Machine > Switches
+* Name S23 as `target1`
+* Set the dropdown type to `PulseSw`
+* Save
+* Export > Visual Pinball > Switches
+
+PROC:
+* Create a switch handler for `target1` when active
+
+        def sw_target1_active(self, sw):
+            self.game.score(1000)           
+            self.game.displayText("Target Hit " + str(1000))
+            return procgame.game.SwitchContinue
+
+VP:
+* Create a new target object. (place where you can hit)
+* Name it `sw23` and set  the type to `HitTargetRound`
+* Copy the subroutine from the VP switch export. `VP_switch.txt` and paste into the table script.
+
+        ' target1 hit 
+        Sub sw23_Hit():vpmTimer.PulseSw 23:End Sub
+
+
+
