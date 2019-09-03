@@ -237,7 +237,7 @@ VP:
         `Dim bsTrough, bssaucer1`
 * Copy ball stack routine from the `VP_ScriptFull.txt` and paste into the table script under the `bsTrough`
 
-        Set bssaucer1=New cvpmSaucer : With bssaucer1
+        Set bssaucer1=New cvpmBallStack : With bssaucer1
         .InitSaucer sw25, 25, 80, 5
         .initSounds "Solenoid", "Solenoid", "Solenoid"
         .CreateEvents "bssaucer1", sw25
