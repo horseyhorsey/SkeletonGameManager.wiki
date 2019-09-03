@@ -109,3 +109,4 @@ SGM:
 VP:
 * Add a new light and place near flippers
 * Rename to L12
+* Add to collection `AllLamps`. Right click lamp and `add to collection`.
