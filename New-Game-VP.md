@@ -219,9 +219,12 @@ SGM:
 PROC:
 * Create a switch handler for `spinner1` when active
 
-        def sw_spinner1_active(self, sw):
-            self.game.score(50)           
-            self.game.sound.play('service_next')
+        def sw_saucer1_active(self, sw):
+            self.game.score(1500)
+            return procgame.game.SwitchContinue
+
+        def sw_saucer1_active_for_2s(self, sw):
+            self.game.score(1500)
             return procgame.game.SwitchContinue
 
 VP:
