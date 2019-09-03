@@ -109,4 +109,6 @@ SGM:
 VP:
 * Add a new light and place near flippers
 * Rename to L12
+* Add 12 to the lights timer interval box
 * Add to collection `AllLamps`. Right click lamp and `add to collection`.
+* Save and Run
