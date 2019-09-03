@@ -96,4 +96,10 @@ VP:
 
 * Put these into VPs script
 
-Run game
+Run game and hit the outlanes to score 1000
+
+---
+
+### Add ball save lamp
+
+
