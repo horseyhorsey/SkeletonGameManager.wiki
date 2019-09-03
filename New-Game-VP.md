@@ -1,4 +1,4 @@
-## Visual Pinball - SGM new game setup
+# Visual Pinball - SGM new game setup
 
 ---
 ##### SGM: = SkeletonGameManager
@@ -6,8 +6,9 @@
 
 ----
 
-## SGM: Create new EmptyGameVP name it VpTest.
+## SGM: 
 
+* Create new EmptyGameVP name it VpTest.
 * Load the game
 * GameConfig > Display > Set scale 3x
 * View > Machine
