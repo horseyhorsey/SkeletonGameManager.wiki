@@ -1,12 +1,12 @@
 ## Visual Pinball - SGM new game setup
 
 ---
-#### SGM: = SkeletonGameManager
-#### VP: = Visual Pinball
+##### SGM: = SkeletonGameManager
+##### VP: = Visual Pinball
 
 ----
 
-SGM: Create new EmptyGameVP name it VpTest.
+## SGM: Create new EmptyGameVP name it VpTest.
 
 * Load the game
 * GameConfig > Display > Set scale 3x
@@ -16,7 +16,7 @@ SGM: Create new EmptyGameVP name it VpTest.
 
 ----
 
-Create new blank VP table and create the following Table Objects
+## Create new blank VP table and create the following Table Objects
 
 * 	Create a timer PinMameTimer "Not Enabled" "Timer interval" 1
 * 	Create a timer PulseTimer "Enabled" "Timer interval 40"
