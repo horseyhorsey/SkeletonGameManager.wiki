@@ -82,3 +82,6 @@ GameMode:
             self.game.score(1000)
             return procgame.game.SwitchContinue
 
+VP:
+
+* Create 2 switches by the table outlanes. Name them `sw21` and `sw22`
