@@ -187,7 +187,7 @@ SGM:
 * Export > Visual Pinball > Switches
 
 PROC:
-* Create a switch handler for `target1` when active
+* Create a switch handler for `spinner1` when active
 
         def sw_spinner1_active(self, sw):
             self.game.score(50)           
