@@ -93,3 +93,7 @@ VP:
         ' outlaneR hit 
         Sub sw22_Hit():Controller.Switch(22) = 1 :End Sub
         Sub sw22_UnHit():Controller.Switch(22) = 0 :End Sub
+
+* Put these into VPs script
+
+Run game
