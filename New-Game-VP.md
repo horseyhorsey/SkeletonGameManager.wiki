@@ -105,3 +105,7 @@ Run game and hit the outlanes to score 1000
 SGM:
 * View > Machine > Lamps
 * Check you have a lamp with a tag named `shoot_again`. `L12`
+
+VP:
+* Add a new light and place near flippers
+* Rename to L12
