@@ -102,4 +102,6 @@ Run game and hit the outlanes to score 1000
 
 ### Add ball save lamp
 
-
+SGM:
+* View > Machine > Lamps
+* Check you have a lamp with a tag named `shoot_again`. `L12`
