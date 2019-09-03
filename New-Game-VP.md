@@ -236,4 +236,8 @@ VP:
         .CreateEvents "bssaucer1", sw25
         End With
 
+* Add a callback
+
+        SolCallback(1) = "bssaucer1.SolOut"
+
 
