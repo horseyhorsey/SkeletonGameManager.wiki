@@ -217,7 +217,7 @@ SGM:
 * Export > Visual Pinball > Full script
 
 PROC:
-* Create a switch handler for `spinner1` when active
+* Create a switch handler for `saucer1` when active. And when active for 2 seconds kick out.
 
         def sw_saucer1_active(self, sw):
             self.game.score(1500)
