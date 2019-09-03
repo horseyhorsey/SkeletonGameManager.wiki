@@ -247,4 +247,32 @@ VP:
 
         SolCallback(1) = "bssaucer1.SolOut"
 
+----
+
+### Add Bumpers
+
+> Bumpers in VP auto fire, so not much need to add coils
+
+SGM:
+* View > Machine > Switches
+* Name S26 as `bumper1`
+* Set the dropdown type to `PulseSw`
+* Save
+* Export > Visual Pinball > Switches
+
+PROC:
+* Create a switch handler for `bumper1` when active
+
+        def sw_bumper1_active(self, sw):
+            self.game.score(500)           
+            self.game.displayText("Bumper Hit " + str(500))
+            return procgame.game.SwitchContinue
+
+VP:
+* Create a new bumper object.
+* Name it `sw26`
+* Copy the subroutine from the VP switch export. `VP_switch.txt` and paste into the table script.
+
+        ' target1 hit 
+        Sub sw26_Hit():vpmTimer.PulseSw 26:End Sub
 
