@@ -225,6 +225,7 @@ PROC:
 
         def sw_saucer1_active_for_2s(self, sw):
             self.game.score(1500)
+            self.game.coils.saucer1.pulse()
             return procgame.game.SwitchContinue
 
 VP:
