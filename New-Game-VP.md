@@ -276,3 +276,31 @@ VP:
         ' target1 hit 
         Sub sw26_Hit():vpmTimer.PulseSw 26:End Sub
 
+----
+
+### Add Slings
+
+> Slings in VP auto fire, so not much need to add coils unless want to
+
+SGM:
+* View > Machine > Switches
+* Should be switches for slings `slingL` `slingR`
+* Set the dropdown type to `PulseSw`
+* Save
+
+PROC:
+* Create a switch handlers for `slingL` and `slingR` when active
+
+        def sw_slingL_active(self, sw):
+            self.game.score(50)           
+            self.game.displayText("Sling L " + str(50))
+            return procgame.game.SwitchContinue
+
+        def sw_slingR_active(self, sw):
+            self.game.score(50)           
+            self.game.displayText("Sling R " + str(50))
+            return procgame.game.SwitchContinue
+
+VP:
+* Update the existing handlers in script. Search for `RightSlingShot_Slingshot` and `LeftSlingShot_Slingshot`
+* Change the `vpmTimer.PulseSw 51` to match the switches number
